@@ -1,0 +1,12 @@
+{"sku": "SKU001", "category": "Storage", "price_cents": 1775, "cost_cents": 890}
+{"sku": "SKU002", "category": "Textiles", "price_cents": 2050, "cost_cents": 1030}
+{"sku": "SKU003", "category": "Lighting", "price_cents": 2325, "cost_cents": 1170}
+{"sku": "SKU004", "category": "Storage", "price_cents": 2600, "cost_cents": 1310}
+{"sku": "SKU005", "category": "Textiles", "price_cents": 2875, "cost_cents": 1450}
+{"sku": "SKU006", "category": "Lighting", "price_cents": 3150, "cost_cents": 1590}
+{"sku": "SKU007", "category": "Storage", "price_cents": 3425, "cost_cents": 1730}
+{"sku": "SKU008", "category": "Textiles", "price_cents": 3700, "cost_cents": 1870}
+{"sku": "SKU009", "category": "Lighting", "price_cents": 3975, "cost_cents": 2010}
+{"sku": "SKU010", "category": "Storage", "price_cents": 4250, "cost_cents": 2150}
+{"sku": "SKU011", "category": "Textiles", "price_cents": 4525, "cost_cents": 2290}
+{"sku": "SKU012", "category": "Lighting", "price_cents": 4800, "cost_cents": 2430}

@@ -1,0 +1,13 @@
+sku,category,price_cents,cost_cents
+SKU001,Storage,1775,890
+SKU002,Textiles,2050,1030
+SKU003,Lighting,2325,1170
+SKU004,Storage,2600,1310
+SKU005,Textiles,2875,1450
+SKU006,Lighting,3150,1590
+SKU007,Storage,3425,1730
+SKU008,Textiles,3700,1870
+SKU009,Lighting,3975,2010
+SKU010,Storage,4250,2150
+SKU011,Textiles,4525,2290
+SKU012,Lighting,4800,2430

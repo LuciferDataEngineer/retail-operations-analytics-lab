@@ -1,0 +1,25 @@
+name: Validate analytics
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Regenerate deterministic analysis
+        run: python src/pipeline.py
+      - name: Test calculations and delivered workbook
+        run: python -m unittest discover -s tests -v
+      - name: Check MongoDB script syntax
+        run: |
+          node --check mongodb/setup.js
+          node --check mongodb/analysis.js
+      - name: Verify committed outputs reproduce
+        run: git diff --exit-code -- data docs

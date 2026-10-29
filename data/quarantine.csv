@@ -1,0 +1,5 @@
+line_id,order_id,sku,ordered_qty,shipped_qty,unit_price_cents,reason
+L000001,ORD00001,SKU008,3,3,3700,duplicate_line_id
+BADSKU,ORD00001,UNKNOWN,4,4,4250,unknown_sku
+BADQTY,ORD00001,SKU006,-1,4,3150,invalid_quantity
+BADORDER,MISSING,SKU012,1,1,4800,unknown_order_id
