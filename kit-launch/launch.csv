@@ -1,0 +1,5 @@
+store,size,opening,sold,discounted,plan_units,prior_units,forecast_units,inbound
+North,M,30,20,0,18,16,20,0
+North,L,20,10,0,10,10,10,4
+West,M,30,8,0,10,8,8,0
+West,L,20,6,4,8,6,6,0
